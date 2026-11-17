@@ -139,7 +139,7 @@ def test_what_each_paid_verb_calls() -> None:
         "gen": ["openai", "xai", "higgsfield"], "gen-set": ["openai", "xai", "higgsfield"],
         "logo": ["openai", "xai", "higgsfield"], "pixel-draw": ["anthropic"], "curation": ["xai"],
         "video": ["xai", "higgsfield"], "video-extend": ["xai"], "video-edit": ["xai"],
-        "video-set": ["xai", "higgsfield"],
+        "video-set": ["xai", "higgsfield"], "tween": ["xai"],
     }
     assert verbs["video-resume"]["providers"] == ["xai", "higgsfield"] and verbs["video-resume"]["paid"] is False
     assert "providers" not in verbs["video-loop"] and verbs["video-loop"]["paid"] is False

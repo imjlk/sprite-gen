@@ -75,5 +75,6 @@ its `--help` and its doc ([docs/README.md](README.md)).
 | `video`, `video-set` | `xai`, `higgsfield` (`--provider higgsfield`, `video-set --video-provider higgsfield`) | yes |
 | `video-extend`, `video-edit` | `xai` | yes |
 | `video-resume` | `xai`, `higgsfield` (`--provider higgsfield`) | no |
+| `tween` | `xai` (`--provider grok`, the default, and `--method video`); codex runs on its own login | yes |
 
 Every other verb calls no provider.
