@@ -29,7 +29,7 @@ KIND = "sprite-gen-capabilities"
 # higgsfield` on its key (codex, `agy` and the `higgsfield` CLI run on their own logins, `base.logins_on`); `curation`
 # reaches xAI by its reroll and in-between buttons (codex or grok); `video` and `video-resume` reach xAI, or
 # Higgsfield by `--provider higgsfield`; `video-set` makes each clip with `video` (`--video-provider`) and checks a
-# side view's facing on Grok. `video-extend` and `video-edit` are Grok's alone. `tween` draws its strip on grok (codex on its own
+# side view's facing on Grok. `video-extend` and `video-edit` are Grok's alone. `transition` draws its strip on grok (codex on its own
 # login) and films `--method video` with `video`.
 PROVIDER_CALLS: dict[str, tuple[str, ...]] = {
     "gen": (address.OPENAI, address.XAI, address.HIGGSFIELD),
@@ -42,7 +42,7 @@ PROVIDER_CALLS: dict[str, tuple[str, ...]] = {
     "video-edit": (address.XAI,),
     "video-resume": (address.XAI, address.HIGGSFIELD),
     "video-set": (address.XAI, address.HIGGSFIELD),
-    "tween": (address.XAI,),
+    "transition": (address.XAI,),
 }
 # Verbs that call a provider and buy nothing: `video-resume` polls and downloads a clip an earlier run bought.
 NO_PURCHASE = frozenset({"video-resume"})
